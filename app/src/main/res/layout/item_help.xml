@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <com.ccs.verba.ui.board.TileView
+        android:id="@+id/help_tile"
+        android:layout_width="@dimen/help_tile"
+        android:layout_height="@dimen/help_tile"
+        android:importantForAccessibility="no" />
+
+    <com.ccs.verba.ui.Label
+        android:id="@+id/help_text"
+        style="@style/Text"
+        android:layout_width="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_weight="1" />
+</LinearLayout>

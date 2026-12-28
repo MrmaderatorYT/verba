@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help">Як грати</string>
+    <string name="stats">Статистика</string>
+    <string name="key_enter">Ввести</string>
+    <string name="key_backspace">Стерти</string>
+    <string name="action_hint">Підказка</string>
+    <string name="action_meaning">Що це означає</string>
+    <plurals name="letters">
+        <item quantity="one">%d літера</item>
+        <item quantity="few">%d літери</item>
+        <item quantity="many">%d літер</item>
+        <item quantity="other">%d літери</item>
+    </plurals>
+
+    <string name="letter_with_mark">%1$s, %2$s</string>
+    <string name="mark_exact">на своєму місці</string>
+    <string name="mark_present">в іншому місці</string>
+    <string name="mark_absent">немає в слові</string>
+
+    <string name="notice_too_short">Замало літер</string>
+    <string name="notice_unknown_word">Такого слова немає в словнику</string>
+    <string name="notice_already_played">Це слово вже було</string>
+    <string-array name="praise">
+        <item>Неймовірно!</item>
+        <item>Блискуче!</item>
+        <item>Чудово!</item>
+        <item>Гарна робота!</item>
+        <item>Добре!</item>
+        <item>На останній спробі!</item>
+    </string-array>
+
+    <string name="result_won">Вгадано: спроба %1$d із %2$d</string>
+    <string name="result_lost">Загадане слово</string>
+    <plurals name="hints_taken">
+        <item quantity="one">%d підказка</item>
+        <item quantity="few">%d підказки</item>
+        <item quantity="many">%d підказок</item>
+        <item quantity="other">%d підказки</item>
+    </plurals>
+    <string name="next_word">Наступне слово</string>
+    <string name="noun">іменник</string>
+    <string name="verb">дієслово</string>
+    <string name="adjective">прикметник</string>
+    <string name="adverb">прислівник</string>
+    <string name="preposition">прийменник</string>
+    <string name="conjunction">сполучник</string>
+    <string name="pronoun">займенник</string>
+    <string name="determiner">означальне слово</string>
+    <string name="numeral">числівник</string>
+    <string name="interjection">вигук</string>
+
+    <string name="hints">Підказки</string>
+    <plurals name="words_fit">
+        <item quantity="one">Підходить ще %d слово</item>
+        <item quantity="few">Підходять ще %d слова</item>
+        <item quantity="many">Підходить ще %d слів</item>
+        <item quantity="other">Підходить ще %d слова</item>
+    </plurals>
+    <string name="hint_meaning">Пояснити слово</string>
+    <string name="hint_meaning_description">Покаже значення, але не саме слово</string>
+    <string name="hint_letter">Відкрити літеру</string>
+    <string name="hint_letter_description">Поставить одну літеру на її місце</string>
+    <string name="hint_remove">Прибрати зайві літери</string>
+    <string name="hint_remove_description">Забере п’ять літер, яких немає в слові</string>
+    <string name="hint_left">×%d</string>
+
+    <string name="stats_played">зіграно</string>
+    <string name="stats_wins">перемог</string>
+    <string name="stats_streak">серія</string>
+    <string name="stats_best">рекорд</string>
+    <string name="stats_attempts">Спроби</string>
+
+    <string name="help_rules">Вгадайте приховане англійське слово за шість спроб. Після кожної спроби форма й колір літер покажуть, наскільки ви близько.</string>
+    <string name="help_exact">Літера стоїть на своєму місці</string>
+    <string name="help_present">Літера є в слові, але в іншому місці</string>
+    <string name="help_absent">Такої літери в слові немає</string>
+    <string name="help_meaning">Наприкінці раунду гра пояснить слово простою англійською.</string>
+    <string name="help_translation">Переклад українською</string>
+    <string name="other_language">English</string>
+    <string name="other_language_tag">en</string>
+    <string name="other_language_description">Перейти на англійську</string>
+    <string name="help_about">Слів у словнику: %1$,d. Без реклами, покупок, збору даних та інтернету.\n\nVerba %2$s — вільна програма на умовах ліцензії GNU GPL v3, без жодних гарантій.</string>
+</resources>

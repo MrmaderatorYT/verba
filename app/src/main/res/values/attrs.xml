@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="Label">
+        <!-- Values follow the order of com.ccs.verba.ui.Fonts. -->
+        <attr name="font" format="enum">
+            <enum name="text" value="0" />
+            <enum name="label" value="1" />
+            <enum name="display" value="2" />
+        </attr>
+    </declare-styleable>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0F1216</color>
+    <color name="sheet">#181C22</color>
+    <color name="raised">#262C35</color>
+    <color name="key">#282E38</color>
+    <color name="line">#2F3742</color>
+    <color name="ink">#EEF1F4</color>
+    <color name="ink_dim">#8C96A3</color>
+    <color name="scrim">#B3000000</color>
+    <color name="ripple">#33EEF1F4</color>
+
+    <!-- Blue and gold are easy to tell apart with any kind of color vision. -->
+    <color name="mark_exact">#6FA8FF</color>
+    <color name="mark_present">#F4C14F</color>
+    <color name="mark_ink">#10141A</color>
+    <color name="mark_absent">#1A1E24</color>
+    <color name="mark_absent_ink">#6E7986</color>
+</resources>

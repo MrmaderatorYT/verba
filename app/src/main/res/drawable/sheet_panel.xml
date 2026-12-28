@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/sheet" />
+    <corners
+        android:topLeftRadius="@dimen/sheet_corner"
+        android:topRightRadius="@dimen/sheet_corner" />
+</shape>

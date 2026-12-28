@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A globe as tall as the letters next to it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="@dimen/text_button"
+    android:height="@dimen/text_button"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M12,2.5a9.5,9.5 0 1,0 0,19a9.5,9.5 0 1,0 0,-19M2.5,12h19M12,2.5c-5.2,5.5 -5.2,13.5 0,19c5.2,-5.5 5.2,-13.5 0,-19"
+        android:strokeWidth="2"
+        android:strokeColor="@color/ink_dim"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

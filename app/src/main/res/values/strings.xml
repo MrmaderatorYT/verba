@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Verba</string>
+    <string name="logo" translatable="false">verba</string>
+
+    <string name="help">How to play</string>
+    <string name="stats">Statistics</string>
+    <string name="key_enter">Enter</string>
+    <string name="key_backspace">Backspace</string>
+    <string name="action_hint">Hint</string>
+    <string name="action_meaning">What it means</string>
+    <plurals name="letters">
+        <item quantity="one">%d letter</item>
+        <item quantity="other">%d letters</item>
+    </plurals>
+
+    <!-- A letter and its mark for screen readers: "A, right place" -->
+    <string name="letter_with_mark">%1$s, %2$s</string>
+    <string name="mark_exact">right place</string>
+    <string name="mark_present">wrong place</string>
+    <string name="mark_absent">not in the word</string>
+
+    <string name="notice_too_short">Not enough letters</string>
+    <string name="notice_unknown_word">No such word in the dictionary</string>
+    <string name="notice_already_played">You have already tried this word</string>
+    <!-- For a win at the first attempt, at the second and so on. -->
+    <string-array name="praise">
+        <item>Incredible!</item>
+        <item>Brilliant!</item>
+        <item>Excellent!</item>
+        <item>Well done!</item>
+        <item>Good job!</item>
+        <item>Just in time!</item>
+    </string-array>
+
+    <string name="result_won">Guessed on attempt %1$d of %2$d</string>
+    <string name="result_lost">The word was</string>
+    <plurals name="hints_taken">
+        <item quantity="one">%d hint</item>
+        <item quantity="other">%d hints</item>
+    </plurals>
+    <string name="joined" translatable="false">%1$s · %2$s</string>
+    <string name="next_word">Next word</string>
+    <string name="noun">noun</string>
+    <string name="verb">verb</string>
+    <string name="adjective">adjective</string>
+    <string name="adverb">adverb</string>
+    <string name="preposition">preposition</string>
+    <string name="conjunction">conjunction</string>
+    <string name="pronoun">pronoun</string>
+    <string name="determiner">determiner</string>
+    <string name="numeral">number</string>
+    <string name="interjection">exclamation</string>
+
+    <string name="hints">Hints</string>
+    <plurals name="words_fit">
+        <item quantity="one">%d word fits what you know so far</item>
+        <item quantity="other">%d words fit what you know so far</item>
+    </plurals>
+    <string name="hint_meaning">Explain the word</string>
+    <string name="hint_meaning_description">Shows the meaning but not the word</string>
+    <string name="hint_letter">Reveal a letter</string>
+    <string name="hint_letter_description">Puts one letter in its place</string>
+    <string name="hint_remove">Remove wrong letters</string>
+    <string name="hint_remove_description">Takes away five letters that are not in the word</string>
+    <string name="hint_left">×%d</string>
+
+    <string name="stats_played">played</string>
+    <string name="stats_wins">wins</string>
+    <string name="stats_streak">streak</string>
+    <string name="stats_best">best streak</string>
+    <string name="stats_attempts">Attempts</string>
+    <string name="percent" translatable="false">%d%%</string>
+
+    <string name="help_rules">Guess the hidden English word in six attempts. After each one, the shape and the color of the letters show how close you are.</string>
+    <string name="help_exact">The letter is in the right place</string>
+    <string name="help_present">The letter is in the word but in the wrong place</string>
+    <string name="help_absent">The letter is not in the word</string>
+    <string name="help_meaning">When the round is over, the game explains the word in simple English.</string>
+    <string name="help_translation">Ukrainian translation</string>
+    <!-- The button that switches the app to the other language, named in that language. -->
+    <string name="other_language">Українська</string>
+    <string name="other_language_tag">uk</string>
+    <string name="other_language_description">Switch to Ukrainian</string>
+    <string name="help_about">Words in the dictionary: %1$,d. No ads, no purchases, no data collection, no internet.\n\nVerba %2$s is free software under the GNU GPL v3 license, without any warranty.</string>
+</resources>

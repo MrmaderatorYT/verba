@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_margin">24dp</dimen>
+    <dimen name="header_height">64dp</dimen>
+    <dimen name="icon_button">56dp</dimen>
+    <dimen name="icon_padding">14dp</dimen>
+    <dimen name="lengths_max_width">250dp</dimen>
+    <dimen name="lengths_height">52dp</dimen>
+    <dimen name="block_gap">16dp</dimen>
+
+    <dimen name="tile_max_size">88dp</dimen>
+    <dimen name="box_stroke">2dp</dimen>
+    <dimen name="shake_distance">12dp</dimen>
+    <dimen name="leaf_size">42dp</dimen>
+
+    <dimen name="keyboard_max_width">640dp</dimen>
+    <dimen name="key_height">72dp</dimen>
+    <dimen name="key_gap">7dp</dimen>
+
+    <dimen name="sheet_max_width">620dp</dimen>
+    <dimen name="sheet_margin">36dp</dimen>
+    <dimen name="pill_height">46dp</dimen>
+    <dimen name="button_height">60dp</dimen>
+    <dimen name="help_tile">56dp</dimen>
+    <dimen name="chart_line_height">38sp</dimen>
+
+    <dimen name="text_caption">16sp</dimen>
+    <dimen name="text_button">18sp</dimen>
+    <dimen name="text_body">19sp</dimen>
+    <dimen name="text_definition">23sp</dimen>
+    <dimen name="text_logo">27sp</dimen>
+    <dimen name="text_title">30sp</dimen>
+    <dimen name="text_word">48sp</dimen>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/SheetPage">
+
+    <com.ccs.verba.ui.Label
+        style="@style/Text.Title"
+        android:text="@string/stats" />
+
+    <com.ccs.verba.ui.Label
+        android:id="@+id/stats_subtitle"
+        style="@style/Text.Caption"
+        android:layout_marginTop="2dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:baselineAligned="false"
+        android:gravity="bottom"
+        android:orientation="horizontal">
+
+        <include
+            android:id="@+id/stats_played"
+            layout="@layout/item_stat" />
+
+        <include
+            android:id="@+id/stats_wins"
+            layout="@layout/item_stat" />
+
+        <include
+            android:id="@+id/stats_streak"
+            layout="@layout/item_stat" />
+
+        <include
+            android:id="@+id/stats_best"
+            layout="@layout/item_stat" />
+    </LinearLayout>
+
+    <com.ccs.verba.ui.Label
+        style="@style/Text.Caption"
+        android:layout_marginTop="26dp"
+        android:layout_marginBottom="8dp"
+        android:text="@string/stats_attempts" />
+
+    <com.ccs.verba.ui.widget.WinsChart
+        android:id="@+id/stats_chart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

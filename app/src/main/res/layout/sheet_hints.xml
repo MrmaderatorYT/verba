@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/SheetPage">
+
+    <com.ccs.verba.ui.Label
+        style="@style/Text.Title"
+        android:text="@string/hints" />
+
+    <com.ccs.verba.ui.Label
+        android:id="@+id/hints_summary"
+        style="@style/Text.Caption"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="8dp" />
+</LinearLayout>

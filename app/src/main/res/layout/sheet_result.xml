@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/SheetPage">
+
+    <com.ccs.verba.ui.Label
+        android:id="@+id/result_summary"
+        style="@style/Text.Caption" />
+
+    <com.ccs.verba.ui.OneLineLabel
+        android:id="@+id/result_word"
+        style="@style/Text"
+        android:layout_marginTop="6dp"
+        android:lineSpacingMultiplier="1"
+        android:textSize="@dimen/text_word"
+        app:font="display" />
+
+    <com.ccs.verba.ui.Label
+        android:id="@+id/result_part_of_speech"
+        style="@style/Text.Caption" />
+
+    <com.ccs.verba.ui.Label
+        android:id="@+id/result_definition"
+        style="@style/Text"
+        android:layout_marginTop="18dp"
+        android:textSize="@dimen/text_definition" />
+
+    <com.ccs.verba.ui.Label
+        android:id="@+id/result_translation"
+        style="@style/Text"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/mark_present"
+        app:font="label" />
+
+    <com.ccs.verba.ui.Label
+        android:id="@+id/result_next"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:background="@drawable/button_filled"
+        android:focusable="true"
+        android:gravity="center"
+        android:minHeight="@dimen/button_height"
+        android:text="@string/next_word"
+        android:textColor="@color/mark_ink"
+        android:textSize="@dimen/text_button"
+        app:font="label" />
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Here the keyboard stands beside the board and does not take its height. -->
+    <item name="keyboard_max_height" type="fraction">60%</item>
+</resources>

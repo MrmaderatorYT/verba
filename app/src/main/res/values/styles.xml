@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Text">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+
+    <style name="Text.Title">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="font">display</item>
+    </style>
+
+    <style name="Text.Caption">
+        <item name="android:textColor">@color/ink_dim</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="font">label</item>
+    </style>
+
+    <style name="IconButton">
+        <item name="android:layout_width">@dimen/icon_button</item>
+        <item name="android:layout_height">@dimen/icon_button</item>
+        <item name="android:background">?android:attr/selectableItemBackgroundBorderless</item>
+        <item name="android:padding">@dimen/icon_padding</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:tint">@color/ink_dim</item>
+    </style>
+
+    <style name="SheetPage">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingStart">@dimen/sheet_margin</item>
+        <item name="android:paddingEnd">@dimen/sheet_margin</item>
+        <item name="android:paddingBottom">@dimen/sheet_margin</item>
+    </style>
+</resources>

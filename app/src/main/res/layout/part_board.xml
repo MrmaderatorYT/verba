@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This is a part of a LinearLayout, so <merge> would not do. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipChildren="false"
+    tools:ignore="MergeRootFrame">
+
+    <com.ccs.verba.ui.board.BoardView
+        android:id="@+id/board"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="@dimen/screen_margin"
+        android:layout_marginTop="@dimen/block_gap"
+        android:layout_marginEnd="@dimen/screen_margin"
+        android:layout_marginBottom="@dimen/block_gap"
+        android:accessibilityLiveRegion="polite" />
+
+    <com.ccs.verba.ui.widget.NoticeView
+        android:id="@+id/notice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/screen_margin"
+        android:layout_marginTop="@dimen/block_gap"
+        android:layout_marginEnd="@dimen/screen_margin"
+        android:layout_marginBottom="@dimen/block_gap"
+        android:background="@drawable/notice"
+        android:elevation="6dp"
+        android:gravity="center"
+        android:paddingStart="18dp"
+        android:paddingTop="11dp"
+        android:paddingEnd="18dp"
+        android:paddingBottom="11dp"
+        android:textColor="@color/mark_ink"
+        android:textSize="@dimen/text_button" />
+</FrameLayout>

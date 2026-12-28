@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/SheetPage">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <com.ccs.verba.ui.OneLineLabel
+            style="@style/Text.Title"
+            android:layout_width="0dp"
+            android:layout_marginEnd="12dp"
+            android:layout_weight="1"
+            android:text="@string/help" />
+
+        <com.ccs.verba.ui.Label
+            android:id="@+id/help_language"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/button_outline"
+            android:contentDescription="@string/other_language_description"
+            android:drawableStart="@drawable/ic_language"
+            android:drawablePadding="8dp"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="@dimen/pill_height"
+            android:paddingStart="14dp"
+            android:paddingEnd="16dp"
+            android:text="@string/other_language"
+            android:textColor="@color/ink"
+            android:textSize="@dimen/text_caption"
+            app:font="label" />
+    </LinearLayout>
+
+    <com.ccs.verba.ui.Label
+        style="@style/Text"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="8dp"
+        android:text="@string/help_rules" />
+
+    <include
+        android:id="@+id/help_exact"
+        layout="@layout/item_help" />
+
+    <include
+        android:id="@+id/help_present"
+        layout="@layout/item_help" />
+
+    <include
+        android:id="@+id/help_absent"
+        layout="@layout/item_help" />
+
+    <com.ccs.verba.ui.Label
+        style="@style/Text"
+        android:layout_marginTop="16dp"
+        android:text="@string/help_meaning" />
+
+    <Switch
+        android:id="@+id/help_translation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:minHeight="48dp"
+        android:text="@string/help_translation"
+        android:textColor="@color/ink"
+        android:textSize="@dimen/text_body" />
+
+    <com.ccs.verba.ui.Label
+        android:id="@+id/help_about"
+        style="@style/Text.Caption"
+        android:layout_marginTop="14dp"
+        app:font="text" />
+</LinearLayout>

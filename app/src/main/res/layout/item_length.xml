@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The background shows only touches and covers nothing, so there is no real overdraw. -->
+<com.ccs.verba.ui.Label xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:background="?android:attr/selectableItemBackgroundBorderless"
+    android:focusable="true"
+    android:gravity="center"
+    android:textColor="@color/length_text"
+    android:textSize="@dimen/text_button"
+    app:font="label"
+    tools:ignore="Overdraw" />

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sizes for phones. Tablets have their own in values-sw600dp and values-sw720dp. -->
+    <dimen name="screen_margin">16dp</dimen>
+    <dimen name="header_height">52dp</dimen>
+    <dimen name="icon_button">48dp</dimen>
+    <dimen name="icon_padding">12dp</dimen>
+    <dimen name="lengths_max_width">200dp</dimen>
+    <dimen name="lengths_height">44dp</dimen>
+    <dimen name="block_gap">10dp</dimen>
+
+    <dimen name="tile_max_size">64dp</dimen>
+    <dimen name="box_stroke">1.5dp</dimen>
+    <dimen name="shake_distance">9dp</dimen>
+    <dimen name="leaf_size">32dp</dimen>
+
+    <dimen name="keyboard_max_width">480dp</dimen>
+    <dimen name="keyboard_margin">4dp</dimen>
+    <dimen name="key_height">60dp</dimen>
+    <dimen name="key_gap">5dp</dimen>
+    <item name="keyboard_max_height" type="fraction">30%</item>
+
+    <dimen name="sheet_max_width">560dp</dimen>
+    <dimen name="sheet_top_gap">16dp</dimen>
+    <dimen name="sheet_margin">26dp</dimen>
+    <dimen name="sheet_corner">28dp</dimen>
+    <dimen name="pill_height">40dp</dimen>
+    <dimen name="button_height">54dp</dimen>
+    <dimen name="help_tile">46dp</dimen>
+    <dimen name="chart_line_height">32sp</dimen>
+
+    <dimen name="text_caption">14sp</dimen>
+    <dimen name="text_button">16sp</dimen>
+    <dimen name="text_body">17sp</dimen>
+    <dimen name="text_definition">20sp</dimen>
+    <dimen name="text_logo">23sp</dimen>
+    <dimen name="text_title">26sp</dimen>
+    <dimen name="text_word">40sp</dimen>
+</resources>
